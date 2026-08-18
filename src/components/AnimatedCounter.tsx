@@ -22,9 +22,19 @@ export const AnimatedCounter: React.FC<AnimatedCounterProps> = ({
   const [hasAnimated, setHasAnimated] = useState(false);
 
   useEffect(() => {
+    if (typeof window === 'undefined') {
+      setCount(target);
+      return;
+    }
+
+    if (!('IntersectionObserver' in window)) {
+      setCount(target);
+      return;
+    }
+
     const observer = new IntersectionObserver(
       (entries) => {
-        if (entries[0].isIntersecting && !hasAnimated) {
+        if (entries[0]?.isIntersecting && !hasAnimated) {
           setHasAnimated(true);
 
           let startTime: number | null = null;
@@ -50,15 +60,23 @@ export const AnimatedCounter: React.FC<AnimatedCounterProps> = ({
           window.requestAnimationFrame(step);
         }
       },
-      { threshold: 0.2 }
+      { threshold: 0.1 }
     );
 
     if (elementRef.current) {
       observer.observe(elementRef.current);
     }
 
+    // Safety timeout: Ensure target value displays after 2.5s even if not scrolled into view
+    const timer = setTimeout(() => {
+      if (!hasAnimated) {
+        setCount(target);
+      }
+    }, 2500);
+
     return () => {
       observer.disconnect();
+      clearTimeout(timer);
     };
   }, [target, duration, hasAnimated]);
 
