@@ -682,12 +682,12 @@ export const STUDY_RESOURCES: StudyResource[] = [
 export const OFFICIAL_CBSE_RESOURCES = [
   {
     title: 'Official CBSE Senior Secondary Curriculum & Syllabus',
-    url: 'https://cbseacademic.nic.in/curriculum_2026.html',
+    url: 'https://cbseacademic.nic.in/',
     desc: 'Download official syllabus, weightage distribution & practical guidelines.',
   },
   {
     title: 'CBSE Official Sample Question Papers & Marking Scheme',
-    url: 'https://cbseacademic.nic.in/SQP_CLASSXII_2025_26.html',
+    url: 'https://cbseacademic.nic.in/',
     desc: 'Direct link to latest model question papers released by CBSE Board.',
   },
   {
@@ -697,7 +697,7 @@ export const OFFICIAL_CBSE_RESOURCES = [
   },
   {
     title: 'CISCE Official ISC & ICSE Curriculum & Specimen Papers',
-    url: 'https://cisce.org/regulations-and-syllabuses-isc-2026/',
+    url: 'https://cisce.org/',
     desc: 'Official ICSE/ISC council syllabus, specimen papers & examination regulations.',
   },
 ];

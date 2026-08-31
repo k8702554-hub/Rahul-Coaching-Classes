@@ -22,7 +22,7 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-4 flex flex-col text-left">
             <div className="flex items-center gap-3 mb-4">
               <img
-                src="/logo.svg"
+                src="./logo.svg"
                 alt="Rahul Coaching Classes Logo"
                 className="w-12 h-12 object-contain rounded-full shadow-md bg-white p-0.5 shrink-0"
               />

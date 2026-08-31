@@ -79,7 +79,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnrollModal }) => {
           {/* Logo & Brand Identity */}
           <a id="brand-logo-link" href="#" className="flex items-center gap-3 group">
             <img
-              src="/logo.svg"
+              src="./logo.svg"
               alt="Rahul Coaching Classes Logo"
               className="w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-full shadow-md shadow-blue-900/10 group-hover:scale-105 transition-transform"
             />
