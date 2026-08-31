@@ -4,7 +4,7 @@ import { INSTITUTE_INFO } from '../data/coachingData';
 
 export const AboutFaculty: React.FC<{ onOpenEnrollModal: () => void }> = ({ onOpenEnrollModal }) => {
   const handleWhatsApp = () => {
-    const url = `https://wa.me/${INSTITUTE_INFO.whatsappNumber}?text=${encodeURIComponent('Hello Rahul Sir, I want to discuss Class 11/12 Chemistry batches and admission.')}`;
+    const url = `https://wa.me/${INSTITUTE_INFO.whatsappNumber}?text=${encodeURIComponent('Hello Rahul Sir, I want to discuss Class 9/11/12 batches and admission.')}`;
     window.open(url, '_blank');
   };
 
@@ -73,7 +73,7 @@ export const AboutFaculty: React.FC<{ onOpenEnrollModal: () => void }> = ({ onOp
                 {/* Floating Experience Chip */}
                 <div className="absolute -bottom-4 -left-4 bg-[#FFC107] text-[#0B3D91] px-4 py-2 rounded-2xl font-extrabold shadow-lg shadow-amber-500/20 text-xs sm:text-sm flex items-center gap-2">
                   <Award className="w-4 h-4 text-[#0B3D91]" />
-                  <span>15+ Years in Agra</span>
+                  <span>30+ Years in Agra</span>
                 </div>
               </div>
             </div>
@@ -96,10 +96,10 @@ export const AboutFaculty: React.FC<{ onOpenEnrollModal: () => void }> = ({ onOp
               {/* Exact Description text from user prompt specification */}
               <div className="prose prose-slate max-w-none text-slate-600 text-base sm:text-lg leading-relaxed mb-8">
                 <p className="mb-4">
-                  <strong>Rahul Sir</strong> is one of Agra&apos;s most respected Chemistry educators, known for simplifying difficult concepts into easy-to-understand lessons. Thousands of students have achieved outstanding board results under his guidance.
+                  <strong>Rahul Sir</strong> is one of Agra&apos;s most respected educators, known for simplifying difficult concepts into easy-to-understand lessons. Thousands of students have achieved outstanding board and academic results under his guidance.
                 </p>
                 <p>
-                  His dedication, conceptual clarity, and student-first teaching approach have made <strong>Rahul Coaching Classes</strong> one of the most trusted coaching institutes in Agra for Class 11 and 12 CBSE &amp; ICSE aspirants.
+                  His dedication, conceptual clarity, and student-first teaching approach have made <strong>Rahul Coaching Classes</strong> one of the most trusted coaching institutes in Agra for Class 9, 11 and 12 CBSE &amp; ICSE aspirants.
                 </p>
               </div>
 

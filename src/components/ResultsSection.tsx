@@ -12,7 +12,7 @@ export const ResultsSection: React.FC<{ onOpenEnrollModal: () => void }> = ({ on
       suffix: '+',
       formatCommas: true,
       label: 'Students Taught',
-      sub: 'Over 15 continuous years across Agra',
+      sub: 'Over 30 continuous years across Agra',
       icon: Users,
       color: '#0B3D91',
       bg: 'bg-blue-50',
@@ -34,7 +34,7 @@ export const ResultsSection: React.FC<{ onOpenEnrollModal: () => void }> = ({ on
       suffix: '+',
       formatCommas: false,
       label: '95%+ Top Performers',
-      sub: 'Scoring 95 to 100 in Board Chemistry',
+      sub: 'Scoring 95% to 100% in Board Exams',
       icon: Trophy,
       color: '#FFC107',
       bg: 'bg-amber-50',
@@ -45,7 +45,7 @@ export const ResultsSection: React.FC<{ onOpenEnrollModal: () => void }> = ({ on
       suffix: '+',
       formatCommas: false,
       label: 'Years Experience',
-      sub: 'Unmatched legacy of chemistry mentorship',
+      sub: 'Unmatched legacy of academic mentorship',
       icon: Award,
       color: '#22C55E',
       bg: 'bg-emerald-50',
@@ -72,7 +72,7 @@ export const ResultsSection: React.FC<{ onOpenEnrollModal: () => void }> = ({ on
           </h2>
 
           <p className="text-slate-600 text-base sm:text-lg">
-            Numbers don&apos;t lie. For over a decade and a half, Rahul Sir&apos;s students have consistently dominated the merit lists of Agra&apos;s premier CBSE and ICSE schools.
+            Numbers don&apos;t lie. For over three decades, Rahul Sir&apos;s students have consistently dominated the merit lists of Agra&apos;s premier CBSE and ICSE schools.
           </p>
         </div>
 
@@ -195,7 +195,7 @@ export const ResultsSection: React.FC<{ onOpenEnrollModal: () => void }> = ({ on
             className="btn-primary-gradient text-white px-8 py-4 rounded-xl font-extrabold text-sm sm:text-base shadow-xl shadow-blue-900/20 inline-flex items-center gap-2 cursor-pointer hover:scale-105"
           >
             <Sparkles className="w-5 h-5 text-[#FFC107]" />
-            <span>Aim for 95%+ in Chemistry – Enroll in 2025-26 Batch</span>
+            <span>Aim for 95%+ in Board Exams – Enroll Now</span>
           </button>
         </div>
 

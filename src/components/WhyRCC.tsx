@@ -34,7 +34,7 @@ export const WhyRCC: React.FC<{ onOpenEnrollModal: () => void }> = ({ onOpenEnro
           </h2>
           
           <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
-            We don&apos;t just teach Chemistry; we ignite conceptual passion. Discover the 8 pillars that have made RCC the gold standard of coaching in Agra.
+            We don&apos;t just teach subjects; we ignite conceptual passion and academic excellence. Discover the 8 pillars that have made RCC the gold standard of coaching in Agra.
           </p>
         </div>
 
@@ -99,7 +99,7 @@ export const WhyRCC: React.FC<{ onOpenEnrollModal: () => void }> = ({ onOpenEnro
               Start Your Journey Today
             </span>
             <h3 className="text-2xl sm:text-3xl font-black font-heading">
-              Experience the Magic of Concept-Based Chemistry Teaching
+              Experience the Magic of Concept-Based Learning
             </h3>
             <p className="text-blue-100 text-sm mt-2">
               Book a complimentary demo lecture and personally experience Rahul Sir&apos;s teaching methodology before taking admission.

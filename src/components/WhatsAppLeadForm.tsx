@@ -5,9 +5,9 @@ import { INSTITUTE_INFO } from '../data/coachingData';
 export const WhatsAppLeadForm: React.FC = () => {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
-  const [studentClass, setStudentClass] = useState<'Class 11th' | 'Class 12th' | 'Repeater / Dropper'>('Class 12th');
+  const [studentClass, setStudentClass] = useState<'Class 9th' | 'Class 11th' | 'Class 12th' | 'Repeater / Dropper'>('Class 12th');
   const [board, setBoard] = useState<'CBSE' | 'ICSE / ISC' | 'UP Board English Medium'>('CBSE');
-  const [message, setMessage] = useState('I want Class 11/12 Chemistry admission and free study material.');
+  const [message, setMessage] = useState('I want admission details and batch timings for Rahul Coaching Classes.');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submittedSuccess, setSubmittedSuccess] = useState(false);
 
@@ -16,7 +16,7 @@ export const WhatsAppLeadForm: React.FC = () => {
     setIsSubmitting(true);
 
     const formattedMessage = `Hello Rahul Sir,
-I would like to inquire about Chemistry admission and free study material.
+I would like to inquire about admission and batch details.
 
 *Student Name:* ${name || 'Prospective Student'}
 *Contact Number:* ${phone || 'Not Provided'}
@@ -161,8 +161,9 @@ Looking forward to your guidance!`;
                         onChange={(e) => setStudentClass(e.target.value as any)}
                         className="w-full px-3.5 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-[#0B3D91] focus:bg-white font-medium"
                       >
-                        <option value="Class 11th">Class 11th Chemistry</option>
-                        <option value="Class 12th">Class 12th Chemistry (Board Special)</option>
+                        <option value="Class 9th">Class 9th (Eng, Maths, Sci)</option>
+                        <option value="Class 11th">Class 11th (Physics, Chemistry)</option>
+                        <option value="Class 12th">Class 12th (Physics, Chemistry)</option>
                         <option value="Repeater / Dropper">Repeater / Dropper</option>
                       </select>
                     </div>

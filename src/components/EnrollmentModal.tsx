@@ -11,7 +11,9 @@ interface EnrollmentModalProps {
 export const EnrollmentModal: React.FC<EnrollmentModalProps> = ({ isOpen, onClose, defaultClass = 'Class 12th' }) => {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
-  const [studentClass, setStudentClass] = useState(defaultClass.includes('11') ? 'Class 11th' : 'Class 12th');
+  const [studentClass, setStudentClass] = useState(
+    defaultClass.includes('9') ? 'Class 9th' : defaultClass.includes('11') ? 'Class 11th' : 'Class 12th'
+  );
   const [board, setBoard] = useState('CBSE');
   const [school, setSchool] = useState('');
   const [submitted, setSubmitted] = useState(false);
@@ -30,7 +32,7 @@ Class: ${studentClass}
 Board: ${board}
 School: ${school || 'Agra School'}
 
-I would like to book a seat / demo session in Rahul Sir's Chemistry batch.`;
+I would like to book a seat / demo session in Rahul Sir's batch at Rahul Coaching Classes.`;
 
     const whatsappUrl = `https://wa.me/${INSTITUTE_INFO.whatsappNumber}?text=${encodeURIComponent(message)}`;
 
@@ -86,13 +88,13 @@ I would like to book a seat / demo session in Rahul Sir's Chemistry batch.`;
             <div className="text-left mb-6">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-blue-50 text-[#0B3D91] rounded-full text-xs font-black uppercase tracking-wider mb-2">
                 <Sparkles className="w-3.5 h-3.5 text-[#FFC107]" />
-                <span>Admissions 2025-26</span>
+                <span>Admissions Open</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-black text-[#0B3D91] font-heading">
                 Enroll with <span className="text-[#00C2A8]">Rahul Sir</span>
               </h3>
               <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                Reserve your seat in Agra&apos;s most reputed Chemistry batch. Limited seats per batch.
+                Reserve your seat in Agra&apos;s most reputed coaching batch. Limited seats per batch.
               </p>
             </div>
 
@@ -143,9 +145,10 @@ I would like to book a seat / demo session in Rahul Sir's Chemistry batch.`;
                     onChange={(e) => setStudentClass(e.target.value)}
                     className="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-[#0B3D91]"
                   >
+                    <option value="Class 9th">Class 9th</option>
                     <option value="Class 11th">Class 11th</option>
                     <option value="Class 12th">Class 12th</option>
-                    <option value="Dropper / Foundation">Dropper</option>
+                    <option value="Dropper / Foundation">Dropper / Foundation</option>
                   </select>
                 </div>
 

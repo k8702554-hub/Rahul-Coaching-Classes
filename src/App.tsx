@@ -61,6 +61,7 @@ export default function App() {
           onOpenStudyMaterialModal={() => handleOpenPreview({
             id: 'res-quick',
             title: 'Class 12 Complete Organic Chemistry Reaction Roadmaps',
+            subject: 'Chemistry',
             classLevel: 'Class 12',
             category: 'Revision Maps',
             fileSize: '4.2 MB',

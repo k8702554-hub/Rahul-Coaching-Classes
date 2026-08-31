@@ -21,24 +21,23 @@ export const Footer: React.FC = () => {
           {/* Col 1: Brand & Legacy (4 cols) */}
           <div className="lg:col-span-4 flex flex-col text-left">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-white to-blue-100 p-0.5 shadow-md">
-                <div className="w-full h-full bg-[#0B3D91] rounded-[10px] flex items-center justify-center text-white">
-                  <span className="font-extrabold text-2xl tracking-wider text-[#FFC107] font-heading">R</span>
-                  <span className="text-white font-bold text-xs -ml-0.5">🧪</span>
-                </div>
-              </div>
+              <img
+                src="/logo.svg"
+                alt="Rahul Coaching Classes Logo"
+                className="w-12 h-12 object-contain rounded-full shadow-md bg-white p-0.5 shrink-0"
+              />
               <div className="flex flex-col">
                 <span className="text-xl font-black leading-tight tracking-tight text-white font-heading uppercase">
-                  Rahul <span className="text-[#00C2A8]">Coaching</span>
+                  Rahul Coaching Classes
                 </span>
                 <span className="text-[10px] font-bold tracking-[0.2em] text-[#FFC107] uppercase">
-                  Pioneer in Quality Education
+                  {INSTITUTE_INFO.tagline}
                 </span>
               </div>
             </div>
 
             <p className="text-blue-100 text-xs sm:text-sm leading-relaxed mb-6">
-              Agra&apos;s most trusted coaching institution for Class 11 and 12 CBSE &amp; ICSE Chemistry. Mentored directly by <strong>Rahul Sir – The Legend of Chemistry</strong> for over 15 years.
+              Agra&apos;s most trusted coaching institution for Class 9, 11 and 12 CBSE &amp; ICSE students. Mentored directly by <strong>Rahul Sir</strong> for over 30 years.
             </p>
 
             {/* Social Icons */}
@@ -108,7 +107,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <a href="#chemistry-topics" className="hover:text-white hover:underline transition-colors">
-                  Chemistry Topics
+                  Subject Topics
                 </a>
               </li>
               <li>
@@ -142,22 +141,22 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2.5 text-xs sm:text-sm text-blue-100 font-medium">
               <li>
                 <a href="#courses" className="hover:text-white transition-colors">
-                  • Class 11 Comprehensive Chemistry
+                  • Class 9 Foundation (Eng, Maths, Sci)
                 </a>
               </li>
               <li>
                 <a href="#courses" className="hover:text-white transition-colors">
-                  • Class 12 Board Special 95%+ Target
+                  • Class 11 (Physics, Chemistry)
+                </a>
+              </li>
+              <li>
+                <a href="#courses" className="hover:text-white transition-colors">
+                  • Class 12 Board Special (Physics, Chemistry)
                 </a>
               </li>
               <li>
                 <a href="#courses" className="hover:text-white transition-colors">
                   • CBSE &amp; ICSE Numerical Problem Camps
-                </a>
-              </li>
-              <li>
-                <a href="#courses" className="hover:text-white transition-colors">
-                  • Organic Reaction Mechanisms Masterclass
                 </a>
               </li>
               <li>

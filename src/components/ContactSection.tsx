@@ -21,7 +21,7 @@ export const ContactSection: React.FC = () => {
 Name: ${formData.name}
 Phone: ${formData.phone}
 Class: ${formData.classLevel}
-Message: ${formData.message || 'I would like to inquire about Chemistry batches.'}`;
+Message: ${formData.message || 'I would like to inquire about coaching batches.'}`;
 
     const whatsappUrl = `https://wa.me/${INSTITUTE_INFO.whatsappNumber}?text=${encodeURIComponent(messageText)}`;
     
@@ -52,7 +52,7 @@ Message: ${formData.message || 'I would like to inquire about Chemistry batches.
           </h2>
 
           <p className="text-slate-600 text-base sm:text-lg">
-            Have queries regarding Class 11 or 12 Chemistry batches, timings, or demo lectures? Connect with us via call, WhatsApp, or drop a message below.
+            Have queries regarding Class 9, 11 or 12 batches, subjects, timings, or demo lectures? Connect with us via call, WhatsApp, or drop a message below.
           </p>
         </div>
 
@@ -201,8 +201,9 @@ Message: ${formData.message || 'I would like to inquire about Chemistry batches.
                         onChange={(e) => setFormData({ ...formData, classLevel: e.target.value })}
                         className="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-[#0B3D91] font-medium"
                       >
-                        <option value="Class 11th">Class 11th Chemistry</option>
-                        <option value="Class 12th">Class 12th Board Special</option>
+                        <option value="Class 9th">Class 9th (Eng, Maths, Science)</option>
+                        <option value="Class 11th">Class 11th (Physics, Chemistry)</option>
+                        <option value="Class 12th">Class 12th (Physics, Chemistry)</option>
                         <option value="Class 11+12 Integrated">Class 11+12 Integrated</option>
                         <option value="Parent / General Inquiry">Parent / General Inquiry</option>
                       </select>

@@ -44,22 +44,22 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnrollModal }) => {
             >
               <span className="w-2.5 h-2.5 rounded-full bg-[#00C2A8] animate-pulse" />
               <span className="text-xs font-extrabold text-[#0B3D91] uppercase tracking-wider font-heading">
-                Agra&apos;s #1 Chemistry Destination
+                Pioneer In Quality Education
               </span>
               <span className="bg-[#0B3D91] text-white text-[10px] px-2 py-0.5 rounded-full font-bold">
-                CBSE & ICSE
+                Class 9, 11 & 12 • CBSE & ICSE
               </span>
             </div>
 
-            {/* Main Headline (64px desktop matching spec) */}
+            {/* Main Headline */}
             <h1
               id="hero-headline"
-              className="text-4xl sm:text-5xl lg:text-[62px] font-black leading-[1.08] tracking-tight text-[#0B3D91] font-heading mb-6"
+              className="text-4xl sm:text-5xl lg:text-[60px] font-black leading-[1.1] tracking-tight text-[#0B3D91] font-heading mb-6"
             >
-              Master Chemistry <br />
-              <span className="text-slate-800">with </span>
+              Excellence in Education <br />
+              <span className="text-slate-800">under </span>
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0B3D91] via-[#00A896] to-[#00C2A8] drop-shadow-sm">
-                Rahul Sir
+                Rahul Sir&apos;s Mentorship
               </span>
             </h1>
 
@@ -68,14 +68,14 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnrollModal }) => {
               id="hero-subheading"
               className="text-base sm:text-xl text-slate-600 mb-8 max-w-2xl leading-relaxed font-normal"
             >
-              Agra&apos;s trusted coaching institute for <strong className="text-slate-800 font-semibold">Class 11 & 12 CBSE and ICSE students</strong>. Experience crystal-clear conceptual teaching, step-by-step reaction mastery, and guaranteed board excellence.
+              Agra&apos;s trusted coaching institute for <strong className="text-slate-800 font-semibold">Class 9 (English, Maths, Science)</strong> and <strong className="text-slate-800 font-semibold">Class 11 &amp; 12 (Physics &amp; Chemistry)</strong> for CBSE &amp; ICSE. Experience crystal-clear conceptual teaching, structured problem solving, and guaranteed academic excellence.
             </p>
 
             {/* Value Highlights Pill Row */}
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-10 w-full max-w-xl text-xs font-semibold text-slate-700">
               <div className="flex items-center gap-2 bg-white/70 backdrop-blur-sm px-3 py-2 rounded-xl border border-slate-200/60 shadow-xs">
                 <CheckCircle className="w-4 h-4 text-[#00C2A8] shrink-0" />
-                <span>15+ Yrs Chemistry Legend</span>
+                <span>30+ Yrs Academic Excellence</span>
               </div>
               <div className="flex items-center gap-2 bg-white/70 backdrop-blur-sm px-3 py-2 rounded-xl border border-slate-200/60 shadow-xs">
                 <CheckCircle className="w-4 h-4 text-[#00C2A8] shrink-0" />
@@ -96,7 +96,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnrollModal }) => {
                 className="btn-primary-gradient text-white px-7 py-4 rounded-xl font-extrabold text-sm sm:text-base shadow-xl shadow-blue-950/20 flex items-center justify-center gap-2.5 transition-all cursor-pointer w-full sm:w-auto"
               >
                 <Sparkles className="w-5 h-5 text-[#FFC107]" />
-                <span>Enroll Now for 2025-26</span>
+                <span>Enroll Now</span>
                 <ArrowRight className="w-4 h-4 ml-1" />
               </button>
 
@@ -124,7 +124,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnrollModal }) => {
             {/* Instant phone trust note */}
             <p className="text-xs text-slate-500 mt-4 flex items-center gap-2">
               <span className="inline-block w-2 h-2 rounded-full bg-[#22C55E]" />
-              Direct Admission Counseling Hotline: <strong className="text-[#0B3D91] font-bold">7060000077</strong> (Mon-Sat 8am-8pm)
+              Direct Admission Counseling Hotline: <strong className="text-[#0B3D91] font-bold">{INSTITUTE_INFO.phone}</strong> (Mon-Sat 5am-9pm | Sun 8am-1pm)
             </p>
           </div>
 
@@ -170,10 +170,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnrollModal }) => {
                 Rahul Sir
               </h3>
               <p className="text-xs sm:text-sm font-semibold text-[#00C2A8] uppercase tracking-wider mb-3">
-                Agra&apos;s Best Chemistry Faculty
+                Agra&apos;s Best Faculty
               </p>
               <p className="text-xs sm:text-sm text-slate-600 mb-6 italic leading-relaxed max-w-xs">
-                &ldquo;Simplifying difficult concepts into easy-to-understand lessons for over 15 years with proven board results.&rdquo;
+                &ldquo;Simplifying difficult concepts into easy-to-understand lessons for over 30 years with proven board results.&rdquo;
               </p>
 
               {/* 2-Column Stats Grid */}

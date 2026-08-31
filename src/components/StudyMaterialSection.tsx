@@ -8,20 +8,24 @@ interface StudyMaterialProps {
 }
 
 export const StudyMaterialSection: React.FC<StudyMaterialProps> = ({ onOpenPreviewModal, onOpenEnrollModal }) => {
-  const [selectedClass, setSelectedClass] = useState<'All' | 'Class 11' | 'Class 12'>('All');
+  const [selectedClass, setSelectedClass] = useState<'All' | 'Class 9' | 'Class 11' | 'Class 12'>('All');
+  const [selectedSubject, setSelectedSubject] = useState<string>('All');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState('');
   const [downloadSuccessToast, setDownloadSuccessToast] = useState<string | null>(null);
 
-  const categories = ['All', 'Notes', 'Formula Sheets', 'Revision Maps', 'PYQ Papers', 'NCERT Solutions'];
+  const subjects = ['All', 'Physics', 'Chemistry', 'Mathematics', 'Science', 'English'];
+  const categories = ['All', 'Notes', 'Formula Sheets', 'Numericals', 'Practice Sheets', 'Previous Year Questions', 'NCERT Solutions'];
 
   const filteredResources = STUDY_RESOURCES.filter((res) => {
     const matchesClass = selectedClass === 'All' || res.classLevel === selectedClass || res.classLevel === 'All';
+    const matchesSubject = selectedSubject === 'All' || res.subject === selectedSubject;
     const matchesCategory = selectedCategory === 'All' || res.category === selectedCategory;
     const matchesSearch = searchQuery === '' || 
       res.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      res.description.toLowerCase().includes(searchQuery.toLowerCase());
-    return matchesClass && matchesCategory && matchesSearch;
+      res.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      res.subject.toLowerCase().includes(searchQuery.toLowerCase());
+    return matchesClass && matchesSubject && matchesCategory && matchesSearch;
   });
 
   const handleDownload = (resource: StudyResource) => {
@@ -50,11 +54,11 @@ export const StudyMaterialSection: React.FC<StudyMaterialProps> = ({ onOpenPrevi
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0B3D91] font-heading tracking-tight mb-4">
-            Free Chemistry <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0B3D91] to-[#00C2A8]">Study Material</span>
+            Free High-Yield <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0B3D91] to-[#00C2A8]">Study Material</span>
           </h2>
 
           <p className="text-slate-600 text-base sm:text-lg">
-            Download Rahul Sir&apos;s exclusive handwritten notes, formula cheat sheets, reaction maps, and previous year solved questions for Class 11 &amp; 12.
+            Download Rahul Sir &amp; faculty curated master notes, formula cheat sheets, numerical workbooks, and previous year solved questions for Class 9, 11 &amp; 12.
           </p>
         </div>
 
@@ -66,7 +70,7 @@ export const StudyMaterialSection: React.FC<StudyMaterialProps> = ({ onOpenPrevi
           </div>
         )}
 
-        {/* Controls: Search, Class Filter, Category Filter */}
+        {/* Controls: Search, Class Filter, Subject Filter */}
         <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm mb-12">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
             
@@ -75,7 +79,7 @@ export const StudyMaterialSection: React.FC<StudyMaterialProps> = ({ onOpenPrevi
               <Search className="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
               <input
                 type="text"
-                placeholder="Search notes, formulas, topics (e.g. Organic, Nernst)..."
+                placeholder="Search notes, formulas, topics (e.g. Kinematics, Mole, Triangles)..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-[#0B3D91] focus:bg-white transition-colors"
@@ -87,7 +91,7 @@ export const StudyMaterialSection: React.FC<StudyMaterialProps> = ({ onOpenPrevi
               <span className="text-xs font-bold text-slate-400 uppercase tracking-wider shrink-0 mr-1">
                 Class:
               </span>
-              {(['All', 'Class 11', 'Class 12'] as const).map((cls) => (
+              {(['All', 'Class 9', 'Class 11', 'Class 12'] as const).map((cls) => (
                 <button
                   key={cls}
                   onClick={() => setSelectedClass(cls)}
@@ -104,22 +108,22 @@ export const StudyMaterialSection: React.FC<StudyMaterialProps> = ({ onOpenPrevi
 
           </div>
 
-          {/* Category Chips */}
+          {/* Subject & Category Filter Chips */}
           <div className="flex flex-wrap items-center gap-2 mt-6 pt-6 border-t border-slate-100">
             <span className="text-xs font-bold text-slate-400 uppercase tracking-wider mr-2">
-              Category:
+              Subject:
             </span>
-            {categories.map((cat) => (
+            {subjects.map((subj) => (
               <button
-                key={cat}
-                onClick={() => setSelectedCategory(cat)}
-                className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
-                  selectedCategory === cat
-                    ? 'bg-[#00C2A8] text-white shadow-xs font-bold'
-                    : 'bg-slate-50 text-slate-600 hover:bg-slate-100'
+                key={subj}
+                onClick={() => setSelectedSubject(subj)}
+                className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+                  selectedSubject === subj
+                    ? 'bg-[#0B3D91] text-white shadow-xs font-bold'
+                    : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                 }`}
               >
-                {cat}
+                {subj}
               </button>
             ))}
           </div>

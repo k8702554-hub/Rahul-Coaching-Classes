@@ -22,7 +22,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnrollModal }) => {
     { name: 'Courses', href: '#courses', icon: BookOpen },
     { name: 'Why RCC', href: '#why-rcc', icon: Sparkles },
     { name: 'About Rahul Sir', href: '#about-faculty', icon: GraduationCap },
-    { name: 'Chemistry Topics', href: '#chemistry-topics', icon: Sparkles },
+    { name: 'Subject Topics', href: '#chemistry-topics', icon: Sparkles },
     { name: 'Results & Toppers', href: '#results', icon: Award },
     { name: 'Study Material', href: '#study-material', icon: Download },
     { name: 'FAQs', href: '#faqs', icon: HelpCircle },
@@ -42,10 +42,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnrollModal }) => {
           <div className="flex items-center gap-2 font-medium">
             <span className="inline-block w-2 h-2 rounded-full bg-[#22C55E] animate-ping" />
             <span className="bg-[#FFC107] text-[#0B3D91] px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider">
-              Admissions Open 2025-26
+              Admissions Open
             </span>
             <span className="hidden sm:inline text-slate-200">
-              New Batches Starting for Class 11th & 12th CBSE / ICSE
+              New Batches Starting for Class 9th, 11th & 12th CBSE / ICSE
             </span>
           </div>
 
@@ -60,7 +60,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnrollModal }) => {
             </a>
             <span className="text-slate-400 hidden md:inline">|</span>
             <span className="hidden md:inline text-slate-300">
-              📍 Sanjay Place & Khandari, Agra
+              📍 75 Laxmi Palace Phase-1, Deori Road, Agra
             </span>
           </div>
         </div>
@@ -78,20 +78,19 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnrollModal }) => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
           {/* Logo & Brand Identity */}
           <a id="brand-logo-link" href="#" className="flex items-center gap-3 group">
-            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#0B3D91] to-[#00C2A8] p-0.5 shadow-md shadow-blue-900/20 group-hover:scale-105 transition-transform">
-              <div className="w-full h-full bg-[#0B3D91] rounded-[10px] flex items-center justify-center text-white">
-                <span className="font-extrabold text-xl tracking-wider text-[#FFC107] font-heading">R</span>
-                <span className="text-white font-bold text-xs -ml-0.5">🧪</span>
-              </div>
-            </div>
+            <img
+              src="/logo.svg"
+              alt="Rahul Coaching Classes Logo"
+              className="w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-full shadow-md shadow-blue-900/10 group-hover:scale-105 transition-transform"
+            />
             <div className="flex flex-col">
               <div className="flex items-center gap-1.5">
-                <span className="text-xl sm:text-2xl font-black leading-tight tracking-tight text-[#0B3D91] font-heading uppercase">
-                  Rahul <span className="text-[#00C2A8]">Coaching</span>
+                <span className="text-lg sm:text-2xl font-black leading-tight tracking-tight text-[#0B3D91] font-heading uppercase">
+                  Rahul Coaching Classes
                 </span>
               </div>
-              <span className="text-[10px] sm:text-[11px] font-semibold tracking-[0.18em] text-[#0B3D91]/80 uppercase">
-                Pioneer in Quality Education
+              <span className="text-[10px] sm:text-[11px] font-semibold tracking-[0.15em] text-[#0B3D91]/80 uppercase">
+                {INSTITUTE_INFO.tagline}
               </span>
             </div>
           </a>
